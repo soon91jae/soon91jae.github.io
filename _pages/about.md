@@ -16,6 +16,10 @@ Previously, I was an AI Research Scientist at **KAIST** and **UNIST**, and an AI
 
 <p class="profile-links"><a href="mailto:sunjaekwon@umass.edu">Email ↗</a><a href="https://scholar.google.com/citations?user=N9ZM-CIAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://github.com/soon91jae">GitHub ↗</a><a href="/cv/">Curriculum Vitae ↗</a></p>
 
+## News
+
+- **December 2026:** [MUSES](https://arxiv.org/abs/2609.00313) has been accepted to **ICLR 2027**!
+
 ## Research
 
 My current interests include:

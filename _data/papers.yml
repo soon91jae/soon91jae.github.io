@@ -1,3 +1,10 @@
+- year: 2027
+  title: "MUSES: Retrieving the Literature That Shapes a Researcher’s Next Paper"
+  authors: "Rohan Pandey, Sunjae Kwon, Hong Yu"
+  venue: "ICLR"
+  paper: "https://arxiv.org/abs/2609.00313"
+  category: "C"
+  number: "C13"
 - year: 2026
   title: "RICE-PO: Turning Retrieval Interactions into Credit Signals for Reasoning Agents"
   authors: "Mingchen Li, Hansi Zeng, Zhuo Qian, Jiatan Huang, Sunjae Kwon, Hamed Zamani, Hong Yu"

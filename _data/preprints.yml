@@ -15,12 +15,6 @@
   authors: "Mingchen Li, R. Pandey, J. Qian, F. Ouyang, Sunjae Kwon, A. Mitra, Zonghai Yao, Hong Yu"
   venue: "arXiv preprint"
   paper: "https://arxiv.org/abs/2609.40108"
-- number: "P4"
-  year: 2026
-  title: "MUSES: A Benchmark for Prospective Intellectual-Roots Retrieval"
-  authors: "R. Pandey, Sunjae Kwon, Hong Yu"
-  venue: "arXiv preprint"
-  paper: "https://arxiv.org/abs/2609.00313"
 - number: "P3"
   year: 2026
   title: "Counterfactual Graph for Multi-Agent LLM Calibration"
