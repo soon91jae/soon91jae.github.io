@@ -42,6 +42,14 @@ jobs:
         run: |
           python -m pip install --disable-pip-version-check bibtexparser==1.4.3 PyYAML==6.0.2
           python scripts/bibtex_to_jekyll.py
+      - name: Render CV pages and PDF
+        working-directory: _cv
+        run: |
+          node render.mjs
+          python bibliography.py
+          docker run --rm --network none -v "$PWD:/cv" -w /cv ghcr.io/xu-cheng/texlive-full@sha256:c06416ebbc69c8e90e07d1f1a6f7a3f9b334e773daa3543ce879ea533317c3a7 latexmk -xelatex -interaction=nonstopmode -halt-on-error CV.tex
+          test -s CV.pdf
+          cp CV.pdf ../files/Sunjae-Kwon-CV.pdf
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6.0.0
       - name: Build with Jekyll
@@ -49,6 +57,10 @@ jobs:
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+      - name: Verify deployed CV
+        run: |
+          test -s _site/files/Sunjae-Kwon-CV.pdf
+          grep -q 'Sunjae-Kwon-CV.pdf' _site/cv/index.html
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v5.0.0
 

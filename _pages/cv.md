@@ -9,6 +9,8 @@ redirect_from:
 
 <p class="page-lead">Research experience, education, and academic activities. For the most current papers, see <a href="/publications/">Publications</a> and <a href="https://scholar.google.com/citations?user=N9ZM-CIAAAAJ&amp;hl=en">Google Scholar</a>.</p>
 
+[Download CV (PDF)](/files/Sunjae-Kwon-CV.pdf)
+
 ## Education
 
 <div class="cv-item"><div class="cv-date">Sep. 2021–Present</div><div><strong>University of Massachusetts Amherst</strong><br>Ph.D. Candidate in Computer Science<br>Advisor: Prof. Hong Yu</div></div>

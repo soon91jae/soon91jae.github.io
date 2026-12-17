@@ -1,0 +1,41 @@
+\documentclass[a4paper,skipsamekey,11pt,english]{curve}
+\PassOptionsToPackage{style=ieee,sorting=ydnt,uniquename=init,defernumbers=true}{biblatex}
+\usepackage{settings}
+ \usepackage{academicons}
+\DefineBibliographyStrings{english}{url={\textsc{url}}}
+\addbibresource{own-bib.bib}
+\mynames{Kwon\bibnamedelima Sunjae,
+  Sunjae\bibnamedelima Kwon,
+  Kwon,\bibnamedelima Sunjae,
+  Lim/Tracy,
+  Lim/L.\bibnamedelimi T.}
+\ifxetexorluatex % If you're using XeLaTeX or LuaLaTeX
+  \usepackage{fontspec} 
+  \usepackage[p,osf,swashQ]{cochineal}
+  \IfFontExistsTF{Cabin-Medium.otf}{\usepackage[medium,bold]{cabin}}{\setsansfont{Latin Modern Sans}}
+  \setmonofont{Latin Modern Mono}
+\else % If you're using pdfLaTeX or latex
+  \usepackage[T1]{fontenc}
+  \usepackage[p,osf,swashQ]{cochineal}
+  \usepackage{cabin}
+  \usepackage[varqu,varl,scale=0.9]{zi4}
+\fi
+\includecomment{fullonly}
+\leftheader{%
+  {\huge\bfseries\sffamily Sunjae Kwon }
+  \href{mailto:sunjaekwon@umass.edu}{\faEnvelope[regular]}
+\href{https://soon91jae.github.io}{\faGlobe}  \href{https://www.linkedin.com/in/sunjae-kwon-1a065b157/}{\faLinkedin}
+\href{https://scholar.google.com/citations?user=N9ZM-CIAAAAJ&hl=en}{\aiGoogleScholar}\\
+}
+\rightheader{~}
+\title{Curriculum Vitae}
+\begin{document}
+\makeheaders[c]
+\makerubric{research_interest}
+\makerubric{education}
+\makerubric{employment}
+\input{publications}
+\makerubric{academic_services}
+\makerubric{invited_talk}
+\makerubric{awards}
+\end{document}
