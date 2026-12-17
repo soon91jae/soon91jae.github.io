@@ -39,29 +39,43 @@ redirect_from:
 
 <div class="cv-item"><div class="cv-date">Medical Informatics</div><div>Epidemiology, Disease Prediction</div></div>
 
+## Teaching Experience
+
+<div class="cv-item"><div class="cv-date">UMass Amherst</div><div><strong>COMPSCI 589 · Machine Learning</strong> (Teaching Assistant)<br>Spring 2025, Fall 2025, Spring 2026, Fall 2026<br>Master’s-level machine learning.</div></div>
+
+<div class="cv-item"><div class="cv-date">UMass Amherst</div><div><strong>COMPSCI 119</strong> (Teaching Assistant)<br>Fall 2021<br>Introduction to programming in Python.</div></div>
+
+<div class="cv-item"><div class="cv-date">Sogang University</div><div><strong>Introduction to Engineering Design</strong> (Teaching Assistant)<br>Spring 2015, Spring 2016<br>Introduction to programming in C.</div></div>
+
+<div class="cv-item"><div class="cv-date">Sogang University</div><div><strong>Data Structures</strong> (Teaching Assistant)<br>Fall 2015<br>Introductory data structures.</div></div>
+
+<div class="cv-item"><div class="cv-date">Sogang University</div><div><strong>Discrete Structures</strong> (Teaching Assistant)<br>Fall 2015<br>Introductory discrete mathematics.</div></div>
+
+<div class="cv-item"><div class="cv-date">Sogang University</div><div><strong>System Programming</strong> (Teaching Assistant)<br>Spring 2015<br>Assembler implementation and distributed statistical language modeling with Hadoop on Amazon Web Services (AWS).</div></div>
+
 ## Invited Talks
 
 <div class="cv-item"><div class="cv-date">Dec. 2024</div><div><strong>Kyungpook National University</strong>, College of Humanities, Automatic Knowledge Base Construction.</div></div>
 
 ## Awards and Achievements
 
-<div class="cv-item"><div class="cv-date">Jun. 2024</div><div><strong>Ubiquitous Robots</strong>, Best Paper Finalist</div></div>
+<div class="cv-item"><div class="cv-date">Jun. 2024</div><div><strong>Best Paper Finalist</strong>, Ubiquitous Robots.</div></div>
 
-<div class="cv-item"><div class="cv-date">Nov. 2017</div><div><strong>TAC KBP 2017</strong>, Fourth place in English slot filling competition.</div></div>
+<div class="cv-item"><div class="cv-date">Nov. 2017</div><div><strong>TAC KBP</strong>, fourth place in English slot filling.</div></div>
 
-<div class="cv-item"><div class="cv-date">Oct. 2016</div><div><strong>Korean NLP Expo 2016</strong>, Second place in Korean named-entity recognition competition.</div></div>
+<div class="cv-item"><div class="cv-date">Oct. 2016</div><div><strong>Korean NLP Expo</strong>, second place in Korean named entity recognition.</div></div>
 
-<div class="cv-item"><div class="cv-date">Aug. 2016</div><div><strong>2016 BioASQ Challenge</strong>, Second place in batches 1 and 2 of the biomedical snippet retrieval competition.</div></div>
+<div class="cv-item"><div class="cv-date">Aug. 2016</div><div><strong>BioASQ Challenge</strong>, second place in biomedical snippet retrieval in both batches 1 and 2.</div></div>
 
-<div class="cv-item"><div class="cv-date">Jul. 2016</div><div><strong>Korea Computer Congress 2016</strong>, Outstanding presentation paper award.</div></div>
+<div class="cv-item"><div class="cv-date">Jul. 2016</div><div><strong>Outstanding Presentation Paper Award</strong>, Korea Computer Congress.</div></div>
 
-<div class="cv-item"><div class="cv-date">Dec. 2015</div><div><strong>KIISE Winter Conference 2015</strong>, Outstanding paper award of the KIISE 2015 student/junior section.</div></div>
+<div class="cv-item"><div class="cv-date">Dec. 2015</div><div><strong>Outstanding Paper Award</strong>, Student/Junior Section, KIISE Winter Conference.</div></div>
 
-<div class="cv-item"><div class="cv-date">Oct. 2015</div><div><strong>Korean NLP Expo 2015</strong>, First place in Korean community-based QA competition.<br>Minister of Culture, Sports &amp; Tourism Award</div></div>
+<div class="cv-item"><div class="cv-date">Oct. 2015</div><div><strong>Minister of Culture, Sports &amp; Tourism Award</strong>, Korean NLP Expo.<br>First place in Korean community-based question answering.</div></div>
 
-<div class="cv-item"><div class="cv-date">Jul. 2015</div><div><strong>Excellence In Teaching Award Spring 2015</strong>, Dean’s award for excellence in teaching.</div></div>
+<div class="cv-item"><div class="cv-date">Jul. 2015</div><div><strong>Dean’s Award for Excellence in Teaching</strong>, Sogang University.<br>System Programming, Spring 2015.</div></div>
 
-<div class="cv-item"><div class="cv-date">Dec. 2014</div><div><strong>KIISE Winter Conference 2014</strong>, Outstanding paper award of the KIISE 2014 student/junior section.</div></div>
+<div class="cv-item"><div class="cv-date">Dec. 2014</div><div><strong>Outstanding Paper Award</strong>, Student/Junior Section, KIISE Winter Conference.</div></div>
 
 ## Publications & Academic Service
 
@@ -70,4 +84,3 @@ See [Publications](/publications/) and [Academic Service](/service/).
 ## Contact
 
 [Email](mailto:sunjaekwon@umass.edu) · [Google Scholar](https://scholar.google.com/citations?user=N9ZM-CIAAAAJ&hl=en) · [GitHub](https://github.com/soon91jae)
-

@@ -8,7 +8,7 @@ function html(s) {
   if (value.includes('\\')) throw Error('Unsupported LaTeX in rubric: '+value)
   return value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 }
-const sections = ['education','employment','research_interest','invited_talk','awards','academic_services']
+const sections = ['education','employment','research_interest','teaching','invited_talk','awards','academic_services']
 function render(name) {
   const src = read(name+'.tex').replace(/(?<!\\)%.*$/gm,'')
   const title = src.match(/\\begin\{rubric\}\{([^}]+)\}/)[1]
@@ -31,3 +31,18 @@ write(cv,current.split('## Education')[0].replace(/\[Download CV \(PDF\)\].*\n\n
   sections.slice(0,-1).map(render).join('\n\n')+'\n\n## Publications & Academic Service'+current.split('## Publications & Academic Service')[1])
 write(service,read(service).split('\n##')[0].trimEnd()+'\n\n'+render('academic_services').split('\n\n').slice(1).join('\n\n')+'\n')
 
+
+const courses = read('teaching.tex').split('\\entry*[').slice(1)
+const page = ['---','layout: single','title: "Teaching"','permalink: /teaching/','author_profile: true','---','']
+let institution
+for (const course of courses) {
+  const [school, body] = course.split('] ')
+  if (school !== institution) {
+    institution = school
+    page.push('## '+(school === 'UMass Amherst' ? 'University of Massachusetts Amherst' : html(school)), '', '*Teaching Assistant*', '')
+  }
+  const [title, terms, summary] = body.split('\\end{rubric}')[0].split('\\par ').map(html)
+  page.push('<div class="cv-item"><div class="cv-date">'+terms.split(', ').reverse().join('<br>')+'</div><div><strong>'+title.replace(' (Teaching Assistant)','')+'</strong><br>'+summary+'</div></div>', '')
+}
+page.push('## Teaching Award', '', '[Dean’s Award for Excellence in Teaching](/cv/#awards-and-achievements)  ', 'Sogang University · System Programming · Spring 2015', '')
+write('../_pages/teaching.md', page.join('\n'))

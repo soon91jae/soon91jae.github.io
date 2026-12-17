@@ -3,7 +3,11 @@ main:
     url: /
   - title: "Publications"
     url: /publications/
-  - title: "Academic Service"
+  - title: "Teaching"
+    url: /teaching/
+  - title: "Service"
     url: /service/
+  - title: "Awards"
+    url: /cv/#awards-and-achievements
   - title: "CV"
     url: /cv/
