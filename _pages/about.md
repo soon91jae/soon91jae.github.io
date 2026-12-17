@@ -30,21 +30,17 @@ My current interests include:
 
 ## Selected Publications <span class="section-aside"><a href="/publications/">Full list →</a></span>
 
-{% assign featured_titles = "ODD: A Benchmark Dataset for the Natural Language Processing Based Opioid Related Aberrant Behavior Detection|Vision Meets Definitions: Unsupervised Visual Word Sense Disambiguation Incorporating Gloss Information|MedJEx: A Medical Jargon Extraction Model with Wiki's Hyperlink Span and Contextualized Masked Language Model Score|Word Sense Disambiguation Based on Word Similarity Calculation Using Word Vector Representation from a Knowledge-Based Graph|A Robust Named-Entity Recognition System Using Syllable Bigram Embedding with Eojeol Prefix Information" | split: "|" %}
 <div class="paper-list paper-list--featured">
-{% for title in featured_titles %}
-  {% assign paper = site.data.papers | where: "title", title | first %}
-  {% if paper %}
+{% for paper in site.data.papers %}
+  {% if paper.selected %}
     <article class="paper-entry">
       <div class="paper-title"><span class="paper-number">[{{ paper.number }}]</span> {% if paper.paper %}<a href="{{ paper.paper }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</div>
       <div class="paper-authors">{{ paper.authors | replace: 'Sunjae Kwon', '<strong>Sunjae Kwon</strong>' }}</div>
-      <div class="paper-meta"><span class="venue">{{ paper.venue }}</span><span class="paper-year">{{ paper.year }}</span>{% if paper.paper %}<a class="paper-link" href="{{ paper.paper }}">Paper ↗</a>{% endif %}{% if paper.code %}<a class="paper-link" href="{{ paper.code }}">Code ↗</a>{% endif %}{% if paper.poster %}<a class="paper-link" href="{{ paper.poster }}">Poster ↗</a>{% endif %}</div>
+      <div class="paper-meta"><span class="venue" style="font-weight:400">{% if paper.major %}<strong style="font-weight:700">{{ paper.venue }}</strong>{% else %}{{ paper.venue }}{% endif %}</span><span class="paper-year">{{ paper.year }}</span>{% if paper.paper %}<a class="paper-link" href="{{ paper.paper }}">Paper ↗</a>{% endif %}{% if paper.code %}<a class="paper-link" href="{{ paper.code }}">Code ↗</a>{% endif %}{% if paper.poster %}<a class="paper-link" href="{{ paper.poster }}">Poster ↗</a>{% endif %}</div>
     </article>
   {% endif %}
 {% endfor %}
 </div>
-
-<p class="updated-note"><strong>*</strong> Equal first-author contribution.</p>
 
 ## Academic Service
 

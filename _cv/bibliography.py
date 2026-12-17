@@ -18,5 +18,10 @@ with Path('own-bib.bib').open('w', encoding='utf8') as out:
             print('@'+kind+'{'+p['number']+',', file=out)
             print('  title={{'+tex(p['title'])+'}},', file=out)
             print('  author={'+authors+'},', file=out)
-            print('  '+field+'={'+tex(p['venue'])+'},', file=out)
+            venue = tex(p['venue'])
+            if p['major']:
+                venue = r'\textbf{' + venue + '}'
+            if p['selected']:
+                print('  keywords={selected},', file=out)
+            print('  '+field+'={'+venue+'},', file=out)
             print('  year={'+str(p['year'])+'}\n}', file=out)

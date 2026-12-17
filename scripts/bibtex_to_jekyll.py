@@ -13,6 +13,16 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 
 
+MAJOR_VENUES = {
+    "ACL", "EMNLP", "NAACL", "EACL", "AACL", "COLING", "CIKM",
+    "AAAI", "IJCAI", "ICLR", "NeurIPS", "ICML", "KDD", "SIGIR", "WWW",
+    "CVPR", "ICCV", "ECCV", "TACL", "Computational Linguistics",
+    "Information Processing & Management", "Pattern Recognition Letters",
+    "The Clinical Journal of Pain", "JAMIA", "JAMA Psychiatry",
+    "The Lancet Psychiatry", "Nature Medicine", "npj Digital Medicine",
+}
+
+
 def normalize_authors(raw):
     # Standard BibTeX separates authors with 'and'. Legacy records can use
     # display-ready comma-separated names; preserve those verbatim.
@@ -85,6 +95,14 @@ def convert(source, target_dir, check=False):
         link = infer_link(entry)
         if link:
             item["paper"] = link.strip()
+        venue = item["venue"].split(" · ")[0].strip()
+        major = category in {"C", "J"} and (
+            venue in MAJOR_VENUES or venue.startswith("Findings of ")
+            or venue.endswith(" Findings")
+        )
+        item["major"] = major
+        first = item["authors"].split(",")[0].strip().rstrip("*")
+        item["selected"] = major and first == "Sunjae Kwon"
         records.append(item)
     seen_numbers = set()
     for c in ("P", "C", "W", "J"):
