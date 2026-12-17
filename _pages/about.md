@@ -12,7 +12,7 @@ redirect_from:
 
 I am a Ph.D. candidate in Computer Science at the **University of Massachusetts Amherst**, advised by **Prof. Hong Yu**. My research lies at the intersection of **natural language processing, machine learning, and healthcare**. I work on lexical semantics and multimodal grounding as well as clinical information extraction, medical language understanding, and computational approaches to healthcare research.
 
-Previously, I was an AI Research Scientist at **KAIST** and **UNIST**, and an AI Research Intern at **Tencent America**. I received my M.S. and B.S. in Computer Science from **Sogang University**.
+I also serve as a Computer Scientist (WOC) at the **VA Bedford Healthcare System**. Previously, I was an AI Research Scientist at **KAIST** and **UNIST**, and an AI Research Intern at **Tencent America**. I received my M.S. and B.S. in Computer Science from **Sogang University**.
 
 <p class="profile-links"><a href="mailto:sunjaekwon@umass.edu">Email ↗</a><a href="https://scholar.google.com/citations?user=N9ZM-CIAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://github.com/soon91jae">GitHub ↗</a><a href="/cv/">Curriculum Vitae ↗</a></p>
 
